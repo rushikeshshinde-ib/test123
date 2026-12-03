@@ -23,3 +23,7 @@ BASE_URL = os.getenv("BASE_URL", "")
 API_BASE_URL = os.getenv("API_BASE_URL", "")
 
 HOME_URL = url(BASE_URL, "/")
+
+API_KEY = os.getenv("API_KEY")
+BEARER_TOKEN = os.getenv("BEARER_TOKEN")
+API_KEY_HEADER = "api_key"
